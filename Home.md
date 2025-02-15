@@ -1,5 +1,5 @@
 # Welcome to the dart_periphery wiki!
 
-This wiki is an extension of [README](https://github.com/pezi/dart_periphery).
+This wiki serves as an extension of the dart_periphery [README](https://github.com/pezi/dart_periphery), providing additional documentation and resources. Explore the sidebar for a list of existing articles.
 
 

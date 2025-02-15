@@ -4,6 +4,7 @@
 
 **Date**: February 15, 2025
 
+[German version](https://flutterdev.at/i2c-bus-auf-dem-banana-pi-bpi-f3-aktivieren/) of this article.
 
 Slowly but surely, more and more SoCs based on the RISC-V architecture are entering the market. Since [Dart](https://dart.dev/get-dart/archive) now also supports RISC-V, I felt the desire to evaluate a RISC-V-based board as part of my project [dart_periphery](https://github.com/pezi/dart_periphery).
 
