@@ -97,7 +97,9 @@ void main() {
 
 Start example
 
+```
 peter@bananapif3:~/dart_periphery/example$ dart i2c_ds1307.dart
+```
 
 Output
 
