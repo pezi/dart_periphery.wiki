@@ -25,11 +25,11 @@ nano k1-bananapi-f3.dts
 Now the status in the I2C-4 block must be changed from `disabled` to `okay`, and then the changes must be written back to the device tree.
 
 ```
-  //i2c4
-	i2c@d4012800 {
-        .....
-		status = "okay";
-	};
+//i2c4
+i2c@d4012800 {
+  .....
+  status = "okay";
+};
 ```
 
 ```
