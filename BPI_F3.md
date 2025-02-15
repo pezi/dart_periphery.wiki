@@ -4,9 +4,12 @@
 
 **Date**: February 15, 2025
 
+
 Slowly but surely, more and more SoCs based on the RISC-V architecture are entering the market. Since [Dart](https://dart.dev/get-dart/archive) now also supports RISC-V, I felt the desire to evaluate a RISC-V-based board as part of my project [dart_periphery](https://github.com/pezi/dart_periphery).
 
 The choice fell on a [Banana Pi BPI-F3](https://docs.banana-pi.org/en/BPI-F3/BananaPi_BPI-F3), which was purchased through Aliexpress directly from the manufacturer SinoVoip Co., Limited. The board, packaged in a simple box without any accessories or documentation, was delivered within just under three weeks without any issues.
+
+![alt text](media/bpi_f3.jpg)
 
 [Armbian](https://www.armbian.com) is supported for this board as a rolling release in the form of a [development version](https://www.armbian.com/bananapi-f3/?ref=flutterdev.at). Under Armbian, interfaces such as I2C, SPI, etc. can be conveniently managed using the `armbian-config` tool. However, this tool is not yet available for the current RISC-V version.
 
