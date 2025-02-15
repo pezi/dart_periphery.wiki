@@ -12,7 +12,7 @@ The choice fell on a [Banana Pi BPI-F3](https://docs.banana-pi.org/en/BPI-F3/Ban
 
 ![alt text](media/bpi_f3.jpg)
 
-[Armbian](https://www.armbian.com) is supported for this board as a rolling release in the form of a [development version](https://www.armbian.com/bananapi-f3/?ref=flutterdev.at). Under Armbian, interfaces such as I2C, SPI, etc. can be conveniently managed using the `armbian-config` tool. However, this tool is not yet available for the current RISC-V version.
+[Armbian](https://www.armbian.com) is supported for this board as a rolling release in the form of a [development version](https://www.armbian.com/bananapi-f3). Under Armbian, interfaces such as I2C, SPI, etc. can be conveniently managed using the `armbian-config` tool. However, this tool is not yet available for the current RISC-V version.
 
 Therefore, the I2C interface must be manually integrated. The following steps were adapted from a post in the [Banana Pi forum](https://forum.banana-pi.org/t/bananapif3-gpio-wiringpi-gpiod-python3-periphery-adafruit-blinka-and-luma-examples/18948). Root privileges are required!
 
@@ -87,7 +87,7 @@ peter@bananapif3:~$ i2cdetect -y -r 4
 70: -- -- -- -- -- -- -- -- 
 ```
 
-At address `0x68` on the I2C bus, there is a **DS3231** real-time clock, which is now controlled using `dart_periphery`. The [example code](https://github.com/pezi/dart_periphery/blob/main/example/i2c_ds1307.dart?ref=flutterdev.at) is then adjusted to use I2C bus number 4 and to indicate that a DS3231 with a temperature sensor is being used.
+At address `0x68` on the I2C bus, there is a **DS3231** real-time clock, which is now controlled using `dart_periphery`. The [example code](https://github.com/pezi/dart_periphery/blob/main/example/i2c_ds1307.dart) is then adjusted to use I2C bus number 4 and to indicate that a DS3231 with a temperature sensor is being used.
 
 ```
 void main() {
