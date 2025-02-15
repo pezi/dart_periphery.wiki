@@ -86,7 +86,7 @@ peter@bananapif3:~$ i2cdetect -y -r 4
 70: -- -- -- -- -- -- -- -- 
 ```
 
-At address 0x68 on the I2C bus, there is a DS3231 real-time clock, which is now controlled using `dart_periphery`. The [example code](https://github.com/pezi/dart_periphery/blob/main/example/i2c_ds1307.dart?ref=flutterdev.at) is then adjusted to use I2C bus number 4 and to indicate that a DS3231 with a temperature sensor is being used.
+At address `0x68` on the I2C bus, there is a **DS3231** real-time clock, which is now controlled using `dart_periphery`. The [example code](https://github.com/pezi/dart_periphery/blob/main/example/i2c_ds1307.dart?ref=flutterdev.at) is then adjusted to use I2C bus number 4 and to indicate that a DS3231 with a temperature sensor is being used.
 
 ```
 void main() {
