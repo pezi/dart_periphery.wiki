@@ -1,6 +1,7 @@
 # Enabling the I2C Bus on the Banana Pi F3
 
 **Author**: [Peter Sauer](https://github.com/pezi)
+
 **Date**: February 15, 2025
 
 Slowly but surely, more and more SoCs based on the RISC-V architecture are entering the market. Since [Dart](https://dart.dev/get-dart/archive) now also supports RISC-V, I felt the desire to evaluate a RISC-V-based board as part of my project [dart_periphery](https://github.com/pezi/dart_periphery).
