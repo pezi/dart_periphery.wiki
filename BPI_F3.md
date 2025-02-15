@@ -22,7 +22,7 @@ dtc -I dtb -O dts -o k1-bananapi-f3.dts k1-bananapi-f3.dtb
 nano k1-bananapi-f3.dts 
 ```
 
-Now the status in the I2C-4 block must be changed from `disabled` to `okay`, and then the changes must be written back to the device tree.
+Now the status in the I2C-4 block must be changed from `disabled` to `okay` ...
 
 ```
 //i2c4
@@ -31,6 +31,9 @@ i2c@d4012800 {
   status = "okay";
 };
 ```
+
+... and then the changes must be written back to the device tree.
+
 
 ```
 dtc -I dts -O dtb -o k1-bananapi-f3.dtb k1-bananapi-f3.dts
