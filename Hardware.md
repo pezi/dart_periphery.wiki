@@ -54,4 +54,13 @@
 * Grove - 125kHz RFID Reader
 * Grove - I2C Color Sensor
 * Grove - I2C IMU 10DOF  3-axis accelerometer, gyroscope, magnetometer and baroscopic
-   
+* Grove - Mini PIR Motion Sensor  
+* Grove - 3-Axis Digital Accelerometer(±1.5g) - MMA7660FC
+* Grove - Touch Sensor - TTP223-BA6 touch detector
+* Grove - Adjustable PIR Motion Sensor
+* Grove - Mini PIR motion sensor with Fresnel lens
+* Grove - Dust sensor
+* Grove - Electricity Sensor
+* Grove - I2C AHT20 Temperature Sensor
+* Grove - Piezo Vibration Sensor
+* Adafruit - I2C PCF8523 RTC
