@@ -45,9 +45,8 @@
 
 ## 📦 Devices in the box that are available but still await their implementation 😴
 * SSD1306 OLED 
-* AHT20 I2C temperature sensor
-* SHT41 Grove I2C humidity temperature sensor  
-* MCP6002 Grove AC-Voltage sensor - RMS AC voltage sensor 
+* Grove SHT41 Grove I2C humidity temperature sensor  
+* Grove MCP6002  AC-Voltage sensor - RMS AC voltage sensor 
 * Grove Infrared Receiver - modulated IR at 38 KHz
 * Grove - Line Finder
 * Grove - NFC Tag
