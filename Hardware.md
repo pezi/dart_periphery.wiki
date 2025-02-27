@@ -64,3 +64,9 @@
 * Grove - I2C AHT20 Temperature Sensor
 * Grove - Piezo Vibration Sensor
 * Adafruit - I2C PCF8523 RTC
+* SPI e-Paper Modules - different sizes 
+* GY-BMI160 6DOF BOSCH 6-axis Acceleration Gyro Gravity Sensor
+* I2C MCP4725 DAC
+* I2C ADS1115 Modul ADC 4 channel
+* I2C SHT45
+* I2C INA219 Current Sensor
