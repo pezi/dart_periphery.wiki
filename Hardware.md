@@ -2,7 +2,7 @@
 
 **Author**: [Peter Sauer](https://github.com/pezi)
 
-**Date**: February 16, 2025
+**Date**: March 9, 2025
 
 ## 🔬 Tested SoC hardware
 
