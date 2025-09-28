@@ -15,7 +15,7 @@
 * [Banana Pi BPI-F3 16GB](https://wiki.banana-pi.org/Banana_Pi_BPI-F3) with a [SpacemiT K1 8 core RISC-V](https://docs.banana-pi.org/en/BPI-F3/SpacemiT_K1), OS: [Armbian DEV](https://www.armbian.com/bananapi-f3), [Wiki](https://github.com/pezi/dart_periphery/wiki/BPI_F3) article
 
 ## 🖥 Supported devices (sensors, actuators, extensions hats and displays)
-
+* [Air530](https://github.com/pezi/dart_periphery/blob/main/example/serial_air530.dart): GPS
 * [SGP30](https://github.com/pezi/dart_periphery/blob/main/example/i2c_sgp30.dart): tVOC and eCO2 Gas Sensor
 * [BME280](https://github.com/pezi/dart_periphery/blob/main/example/i2c_bme280.dart): Temperature, humidity and pressure sensor.
 * [BME680](https://github.com/pezi/dart_periphery/blob/main/example/i2c_bme680.dart): Temperature, humidity pressure and gas (Indoor Airy Quality) sensor.
@@ -49,7 +49,6 @@
 
 
 ## 📦 Devices in the box that are available but still await their implementation 😴
-* GPS Air530
 * Grove MCP6002  AC-Voltage sensor - RMS AC voltage sensor 
 * Grove Infrared Receiver - modulated IR at 38 KHz
 * Grove - Line Finder
@@ -73,3 +72,5 @@
 * I2C ADS1115 Modul ADC 4 channel
 * I2C SHT45
 * I2C INA219 Current Sensor
+* I2C VEML7700 120k Lux
+* I2C Radar-24GHz-HLK-LD2410B 
